@@ -1,0 +1,21 @@
+#place this file in  $HOME/.config/systemd/user
+#$ systemctl --user enable BurnInTempMonitor.service  
+#$ systemctl --user daemon-reload
+#$ systemctl --user start BurnInTempMonitor.service
+[Unit]
+Description=Burn in Run Monitoring Service
+#After=network-online.target
+#Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/BI2/burintools/misc/python
+ExecStart=/usr/bin/python BurnInTempMonitor.py
+Restart=always
+RestartSec=600
+RestartMaxDelaySec=1200s
+RestartSteps=20
+#Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target
