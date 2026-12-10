@@ -1,0 +1,1 @@
+This toolbox is designed for automated control and analysis on the Burn-in system. Its scope is to help the operators streamline the procedure during the CMS Outer tracker 2S module production. The detailed instructions are written in the Docs.
